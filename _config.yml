@@ -1,16 +1,34 @@
-remote_theme: "mmistakes/minimal-mistakes"
+remote_theme: yaoyao-liu/minimal-light
 
-plugins:
-  - jekyll-include-cache
+# Basic information
 title: Lakshmi J. Naik
+position: PhD Student
+affiliation: Department of Physics
+email: lakshmijnaik09@gmail.com
 
-logo: /assets/lakshmi.jpg
+# Profile description
+description: >
+  PhD student in theoretical high energy physics.
+  Research interests include Quark-Gluon Plasma,
+  relativistic hydrodynamics and exotic stars.
 
-description: |
-  PhD Student<br>
-  Department of Physics<br><br>
+keywords: theoretical physics, QGP, relativistic hydrodynamics
 
-  <a href="https://inspirehep.net/authors/1790630?ui-citation-summary=true">INSPIRE-HEP</a><br>
-  <a href="https://scholar.google.com/citations?user=9gkB79UAAAAJ&hl=en">Google Scholar</a><br>
+# Academic profiles
+google_scholar: https://scholar.google.com/citations?user=9gkB79UAAAAJ&hl=en
 
-  lakshmijnaik09@gmail.com
+github_link: https://github.com/lakshmi-naik
+
+# Profile photograph
+avatar: ./assets/lakshmi.jpg
+
+# Appearance
+auto_dark_mode: false
+font: "Serif"
+
+# Footer
+enable_footnote: true
+
+# Plugins
+plugins:
+  - jekyll-remote-theme
