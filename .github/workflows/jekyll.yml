@@ -27,7 +27,7 @@ jobs:
     - name: Install gems
       run: |
         gem install jekyll
-        gem install jekyll-theme-minimal
+        gem install jekyll-remote-theme
 
     - name: Build site
       run: jekyll build
